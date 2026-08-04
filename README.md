@@ -103,7 +103,7 @@ Switch / Router Console
 ```zsh
 git clone https://github.com/oahc-zhang/macos-spp-console-bridge.git
 cd macos-spp-console-bridge
-./build.sh
+zsh ./build.sh
 ```
 
 输出：

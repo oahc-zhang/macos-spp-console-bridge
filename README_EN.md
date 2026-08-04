@@ -72,7 +72,7 @@ Only one local terminal client is retained. Do not open the generated macOS `/de
 ```zsh
 git clone https://github.com/oahc-zhang/macos-spp-console-bridge.git
 cd macos-spp-console-bridge
-./build.sh
+zsh ./build.sh
 ```
 
 The output is an ad-hoc signed, non-notarized application. A downloaded build may require Finder **Open** from the context menu or approval in **System Settings → Privacy & Security**.
