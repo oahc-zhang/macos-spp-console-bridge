@@ -11,9 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build universal app
-        run: ./build.sh
+        run: zsh ./build.sh
       - name: Verify bundle
-        run: ./scripts/check-release.sh
+        run: zsh ./scripts/check-release.sh
       - uses: actions/upload-artifact@v4
         with:
           name: SPP-Console-Bridge-macOS
