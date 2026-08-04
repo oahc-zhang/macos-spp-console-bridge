@@ -1,0 +1,20 @@
+name: Build macOS app
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build universal app
+        run: ./build.sh
+      - name: Verify bundle
+        run: ./scripts/check-release.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SPP-Console-Bridge-macOS
+          path: build/SPP-Console-Bridge-v0.1.0-macOS.zip
